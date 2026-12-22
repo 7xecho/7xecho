@@ -3,6 +3,7 @@
 > Construire des choses, les casser, les réparer… finalement.
 
 🎓 En **BTS CIEL**, passion cybersécurité et informatique
+
 📍 France
 
 ### 🔭 En ce moment
